@@ -1,0 +1,17 @@
+{
+  "name": "skill-bot",
+  "version": "1.0.0",
+  "description": "Bot que chama skills de IA via inference.sh",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "chat": "node src/index.js chat",
+    "image": "node src/index.js image",
+    "search": "node src/index.js search",
+    "tts": "node src/index.js tts"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0"
+  }
+}
